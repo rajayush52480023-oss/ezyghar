@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>EzyGhar - Home Services Marketplace</title>
+    <meta
+      name="description"
+      content="Book cleaning, plumbing, cooking, drivers, and laundry with transparent pricing and verified workers."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="orb orb-a"></div>
+    <div class="orb orb-b"></div>
+    <div class="orb orb-c"></div>
+
+    <div class="phone-frame">
+      <header class="topbar">
+        <div class="topbar-location">
+          <div class="topbar-pin" aria-hidden="true">&#9673;</div>
+          <div class="topbar-copy">
+            <p class="topbar-label">Service area</p>
+            <h1 id="topbar-title">Bengaluru, India</h1>
+          </div>
+        </div>
+
+        <div class="topbar-actions">
+          <button class="icon-btn" type="button" aria-label="Notifications">
+            &#128276;
+          </button>
+          <div class="segmented" aria-label="Language toggle">
+            <button class="lang-toggle active" data-lang="en" type="button">EN</button>
+            <button class="lang-toggle" data-lang="hi" type="button">HI</button>
+          </div>
+        </div>
+      </header>
+
+      <main id="app" class="app-content"></main>
+
+      <nav class="bottom-nav" id="bottom-nav">
+        <button class="nav-tab active" data-nav="home" type="button">
+          <span class="nav-icon">&#8962;</span>
+          <span class="nav-label">Home</span>
+        </button>
+        <button class="nav-tab" data-nav="services" type="button">
+          <span class="nav-icon">&#128722;</span>
+          <span class="nav-label">Services</span>
+        </button>
+        <button class="nav-tab" data-nav="bookings" type="button">
+          <span class="nav-icon">&#128203;</span>
+          <span class="nav-label">Bookings</span>
+        </button>
+        <button class="nav-tab" data-nav="profile" type="button">
+          <span class="nav-icon">&#128100;</span>
+          <span class="nav-label">Profile</span>
+        </button>
+      </nav>
+    </div>
+
+    <script src="./core.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>
